@@ -1,0 +1,30 @@
+{
+  "books": {},
+  "users": {
+    "U-d06c5591": {
+      "class": "Admin",
+      "user_id": "U-d06c5591",
+      "name": "Librarian",
+      "email": "admin@library",
+      "username": "admin",
+      "_password": "admin",
+      "role": "Admin",
+      "borrowed_books": []
+    },
+    "U-f7f1f1d1": {
+      "class": "Student",
+      "user_id": "U-f7f1f1d1",
+      "name": "khaleel",
+      "email": "khaeelba@gmail.com",
+      "username": "khaleel",
+      "_password": "1234",
+      "role": "Student",
+      "borrowed_books": []
+    }
+  },
+  "transactions": {},
+  "username_index": {
+    "admin": "U-d06c5591",
+    "khaleel": "U-f7f1f1d1"
+  }
+}
